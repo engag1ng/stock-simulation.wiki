@@ -35,7 +35,7 @@ NN: Not Null
 | |start_capital|REAL|❌|❌|❌|❌|The capital that the strategy could invest in the beginning.|
 | |strategy|TEXT|❌|❌|❌|❌|The name of the strategy.|
 
-# Python API
+# API
 The database API is written in Python and can be found in the path `/database/db_api.py`.
 
 The API currently supports three functions for interacting with the database.
