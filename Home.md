@@ -1,6 +1,6 @@
-Welcome to the Metis Wiki!
+**Welcome to the Metis Wiki!**
 
-> [!NOTE] Metis
-> Metis is the Greek god of insight. Exactly what this stock simulator will provide you with!
+>[!NOTE]
+>In Greek Mythology, Metis is known as the goddess of wisdom and insight; exactly what this stock market simulation platform will provide you with!
 
 🚧 This page is still being worked on...
