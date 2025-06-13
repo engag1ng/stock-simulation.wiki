@@ -40,7 +40,7 @@ The database API is written in Python and can be found in the path `/database/db
 
 The API currently supports three functions for interacting with the database.
 ## Create Database
-The `create_db()` function has no arguments and creates the database data.db, following the schema shown in [[#Structure]]. It safely establishes and closes the connection to the database.
+The `create_db()` function has no arguments and creates the database data.db, following the schema shown in [[Database#Structure]]. It safely establishes and closes the connection to the database.
 ## Initialize Connection
 The `initialize_db()` function has no arguments and initializes a connection and creates a cursor. It returns both in the same order as previously named.
 ## Close Connection
