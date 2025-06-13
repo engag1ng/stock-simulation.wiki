@@ -50,7 +50,19 @@ from database.api import create_db # Allows you to use create_db() in this file
 
 ## Create Database
 The `create_db()` function has no arguments and creates the database data.db, following the schema shown in the [[Structure|Database#Structure]] section. It safely establishes and closes the connection to the database.
+For example:
+```python
+create_db()
+```
 ## Initialize Connection
 The `initialize_db()` function has no arguments and initializes a connection and creates a cursor. It returns both in the same order as previously named.
+For example:
+```python
+connection, cursor = initialize_db()
+```
 ## Close Connection
 The `close_db()` function takes `conn` as a positional argument and safely closes the connection to the database.
+For example:
+```python
+close_db(connection)
+```
