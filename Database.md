@@ -36,9 +36,18 @@ NN: Not Null
 | |strategy|TEXT|❌|❌|❌|❌|The name of the strategy.|
 
 # API
-The database API is written in Python and can be found in the path `/database/db_api.py`.
+The database API is written in Python and can be found in the path `/database/api.py`.
 
-The API currently supports three functions for interacting with the database.
+## Usage
+To use the Database API in another Python script you can import the functions by using:
+```python
+from database.api import <function>
+```
+for example:
+```python
+from database.api import create_db # Allows you to use create_db() in this file
+```
+
 ## Create Database
 The `create_db()` function has no arguments and creates the database data.db, following the schema shown in the [[Structure|Database#Structure]] section. It safely establishes and closes the connection to the database.
 ## Initialize Connection
