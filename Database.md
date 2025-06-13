@@ -66,3 +66,22 @@ For example:
 ```python
 close_db(connection)
 ```
+## Insert feature
+The `insert_feature()` function takes `conn` and `feature_func` as positional arguments and adds the feature to every row by applying the function.
+When `feature_func` gets called it, a dictionary is parsed with the following keys: "timestamp", "symbol", "open", "high", "low", "close", "volume"
+
+It is expected, that the `feature_func` returns a dict of 'feature_name: value' pairs for example:
+
+{"rsi": 10.6, "ema20": 512.838}
+
+For example:
+```python
+insert_feature(connection, my_function)
+```
+## Remove feature
+The `remove_feature()` function takes `conn` and `feature_to_remove` as positional arguments and deletes the feature from every row of the table. `feature_to_remove` is expected to be a string, that denotes the feature name also known as `feature_name` that was used when [[inserting|Database#Insert-feature]] the feature.
+
+For example:
+```python
+remove_feature(connection, "rsi")
+```
