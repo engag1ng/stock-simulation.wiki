@@ -1,7 +1,5 @@
-# Database
-
-## Structure
-Metis uses a SQLite database stored in the file `data.db`.
+# Structure
+Metis uses a SQLite database stored in the file `/database/data.db`.
 
 PK: Primary Key
 
@@ -36,3 +34,14 @@ NN: Not Null
 | |revenue|REAL|❌|❌|❌|❌|Float value of total revenue the strategy made. Can be negative if the strategy lost money.|
 | |start_capital|REAL|❌|❌|❌|❌|The capital that the strategy could invest in the beginning.|
 | |strategy|TEXT|❌|❌|❌|❌|The name of the strategy.|
+
+# Python API
+The database API is written in Python and can be found in the path `/database/db_api.py`.
+
+The API currently supports three functions for interacting with the database.
+## Create Database
+The `create_db()` function has no arguments and creates the database data.db, following the schema shown in [[#Structure]]. It safely establishes and closes the connection to the database.
+## Initialize Connection
+The `initialize_db()` function has no arguments and initializes a connection and creates a cursor. It returns both in the same order as previously named.
+## Close Connection
+The `close_db()` function takes `conn` as a positional argument and safely closes the connection to the database.
