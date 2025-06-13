@@ -2,9 +2,13 @@
 
 ## Structure
 Metis uses a SQLite database stored in the file `data.db`.
+
 PK: Primary Key
+
 AI: Auto-increment
+
 UN: Unique
+
 NN: Not Null
 
 
@@ -29,6 +33,6 @@ NN: Not Null
 | |start_price|REAL|❌|❌|❌|❌|The starting price of the simulation|
 | |path|TEXT|❌|❌|❌|❌|The simulated stock data in a NOT YET DEFINED format|
 | |decisions|TEXT|❌|❌|❌|❌|Stores the decisions the strategy made in a NOT YET DEFINED format|
-| |revenue|REAL|❌|❌|❌|❌|
-| |start_capital|REAL|❌|❌|❌|❌|
-| |strategy|TEXT|❌|❌|❌|❌|
+| |revenue|REAL|❌|❌|❌|❌|Float value of total revenue the strategy made. Can be negative if the strategy lost money.|
+| |start_capital|REAL|❌|❌|❌|❌|The capital that the strategy could invest in the beginning.|
+| |strategy|TEXT|❌|❌|❌|❌|The name of the strategy.|
